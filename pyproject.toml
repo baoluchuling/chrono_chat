@@ -3,7 +3,7 @@ name = "chrono-chat"
 version = "0.1.0"
 description = "A unified bridge for various AI APIs with async support"
 authors = ["Your Name <you@example.com>"]
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
 readme = "README.md"
 
 [tool.poetry.dependencies]
